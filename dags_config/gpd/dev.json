@@ -15,10 +15,15 @@
     },
     "xref_datasets": {
         "payment_option": [
-            "silver_gpd_transfer"
+            "silver_gpd_transfer",
+            "silver_gpd_payment_position"
         ],
         "payment_position": [
             "silver_gpd_payment_option"
+        ],
+        "transfer": [
+            "silver_gpd_payment_option",
+            "dl_tassonomie.gold_tassonomia_pagopa"
         ]
     }
 }

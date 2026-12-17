@@ -1,6 +1,6 @@
 {
     "repository": "pagopa/pdnd-data-contracts",
-    "ref": "dqf-update-pagopa-dc",
+    "ref": "dqf-update-pagopa-dc-gpd",
     "dl_layer": "silver",
     "watermark_bootstrap_from": "2026-01-01T00:00:00",
     "schedule": "15 3 * * *",
@@ -15,10 +15,15 @@
     },
     "xref_datasets": {
         "payment_option": [
-            "silver_gpd_transfer"
+            "silver_gpd_transfer",
+            "silver_gpd_payment_position"
         ],
         "payment_position": [
             "silver_gpd_payment_option"
+        ],
+        "transfer": [
+            "silver_gpd_payment_option",
+            "dl_tassonomie.gold_tassonomia_pagopa"
         ]
     }
 }
